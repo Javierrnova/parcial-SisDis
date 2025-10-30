@@ -1,0 +1,26 @@
+{
+  "name": "parcial-sisdis",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Javierrnova/parcial-SisDis.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Javierrnova/parcial-SisDis/issues"
+  },
+  "homepage": "https://github.com/Javierrnova/parcial-SisDis#readme",
+  "dependencies": {
+    "express": "^4.21.1",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}
